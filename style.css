@@ -1,0 +1,137 @@
+.logo-box{
+    background-color:rgb(139, 171, 89);
+    border-radius: 10px;
+}
+
+.logo-para{
+    color:white;
+    margin-left: 4px;
+    margin-right: 4px;
+    margin-bottom: 0px;
+}
+
+a{
+    color:white;
+    margin-left:3px;
+}
+
+.card{
+    margin-top:20px;
+}
+
+img{
+    height:400px;
+    object-fit: cover;
+}
+
+.home-img{
+    height:94vh;
+    width:100vw;
+}
+
+.overlay-box{
+    position:absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+
+    background:rgba(255,255,255,0.9);
+    padding:35px;
+    width:1200px;
+    height:400px;
+
+    border-radius:10px;
+    z-index:10;
+}
+
+.overlay-box h1{
+    font-size:52px;
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+.tagline{
+    font-size:24px;
+    font-weight:600;
+    color:#198754;
+    margin-bottom:15px;
+}
+
+.description{
+    font-size:19px;
+    line-height:1.7;
+    color:#444;
+    margin-bottom:25px;
+}
+
+.minister-btn{
+    display:inline-block;
+    padding:12px 24px;
+    font-size:18px;
+    background:#198754;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:30px;
+}
+
+.minister-contact-container{
+    width:80%;
+    max-width:1000px;
+    margin:40px auto;
+    padding:30px;
+}
+
+.minister-contact-header{
+    display:flex;
+    gap:30px;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.minister-contact-image{
+    width:250px;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.minister-contact-info h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.minister-contact-info p{
+    font-size:22px;
+    color:#555;
+}
+
+.minister-contact-form{
+    display:flex;
+    flex-direction:column;
+}
+
+.minister-contact-form label{
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.minister-contact-form input,
+.minister-contact-form textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.minister-contact-form button{
+    margin-top:20px;
+    width:200px;
+    padding:12px;
+    border:none;
+    background:#198754;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
